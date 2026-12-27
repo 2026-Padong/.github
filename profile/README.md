@@ -6,13 +6,9 @@
 
 **Team WAVE** · 2026년 서울시 빅데이터 활용 경진대회 · 서비스 개발 부문
 
-**저장소**　[웹 프론트엔드](https://github.com/2026-Padong/padong_web) · [백엔드](https://github.com/2026-Padong/padong_server) · [AI 추천](https://github.com/2026-Padong/padong_AI)
-
 [공동구매 참여](#동네-공동구매) · [사장님 운영](#사장님-모임-관리) · [취향 추천](#맞춤-동네-찾기) · [직장 추천](#출퇴근-동네-찾기) · [실시간 정보](#실시간-이-동네) · [동네 뉴스](#동네-뉴스) · [마이페이지](#마이페이지) · [기술 구성](#기술-구성)
 
 ![파동 홈에서 직장과 취향으로 동네를 찾고 용산구 날씨와 소분 모임을 확인하는 화면](https://raw.githubusercontent.com/2026-Padong/.github/main/profile/screenshots/intro.png)
-
-> **화면 안내** · 파동 웹을 로컬에서 실행해 캡처했습니다. 가게와 주문, 추천 순위, 지역 수치와 뉴스는 시연용 예시이며 실제 결제는 발생하지 않았습니다. 추천과 가게 화면은 목록과 상세 패널을 중심으로 담았습니다.
 
 ## 동네 공동구매
 
@@ -125,7 +121,7 @@
 | ![접수됨 상태에서 픽업 준비 완료를 선택하는 화면](https://raw.githubusercontent.com/2026-Padong/.github/main/profile/screenshots/owner-prep-action.png) | ![픽업 준비 완료 상태에서 픽업 완료를 선택하는 화면](https://raw.githubusercontent.com/2026-Padong/.github/main/profile/screenshots/owner-ready-action.png) |
 | 준비가 끝나면 **픽업 준비 완료**를 누릅니다. | 수령을 확인하고 **픽업 완료**로 모임을 마칩니다. |
 
-**모임 내역**에서 시작일과 종료일을 지정해 완료·거절된 모임을 찾습니다. 모임 하나를 열면 모집·마감·완료 시각, 참여 인원, 총액과 참여자별 주문을 다시 확인할 수 있습니다.
+**모임 내역**에서 시작일과 종료일을 지정해 완료·거절된 모임을 찾습니다. 모임 하나를 열면 모집 마감 완료 시각, 참여 인원, 총액과 참여자별 주문을 다시 확인할 수 있습니다.
 
 ![기간별 모임 내역과 후암 오븐의 5인 모임 총액 47,500원](https://raw.githubusercontent.com/2026-Padong/.github/main/profile/screenshots/owner-history.png)
 
